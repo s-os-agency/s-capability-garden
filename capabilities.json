@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "title": "S/ Capability Garden",
+  "description": "A living tree of human judgment and AI capability.",
+  "levels": [
+    { "level": 1, "name": "Skill", "description": "Individual skill" },
+    { "level": 2, "name": "Compound talent", "description": "Combined workflow" },
+    { "level": 3, "name": "Specialism", "description": "End-to-end specialism" }
+  ],
+  "capabilities": [
+    {
+      "name": "Core Awareness",
+      "level": 0,
+      "requires": "Context, intent and the ability to pause before acting.",
+      "practice": "Name the desired outcome, separate noise from signal, and choose the next useful action.",
+      "evidence": "A clear outcome statement, observed context, and a deliberate pause before action."
+    },
+    {
+      "name": "Ideation",
+      "level": 1,
+      "requires": "A clear problem, audience and constraints.",
+      "practice": "Generate distinct options, compare their usefulness and select a testable idea.",
+      "evidence": "An option shortlist, selection rationale and a falsifiable next experiment."
+    },
+    {
+      "name": "Design",
+      "level": 2,
+      "requires": "An idea, user need and task definition.",
+      "practice": "Turn the task into a clear flow with understandable controls and states.",
+      "evidence": "A screen flow, interaction notes and a reviewed prototype."
+    },
+    {
+      "name": "Visual Craft",
+      "level": 3,
+      "requires": "Design fundamentals and a clear communication purpose.",
+      "practice": "Refine typography, spacing, hierarchy, color and rhythm.",
+      "evidence": "A finished visual system with measured contrast and consistent spacing."
+    },
+    {
+      "name": "Curiosity",
+      "level": 1,
+      "requires": "A situation worth understanding.",
+      "practice": "Turn observations into questions; investigate an assumption.",
+      "evidence": "A question list, investigated assumptions and updated understanding."
+    },
+    {
+      "name": "Prototype",
+      "level": 1,
+      "requires": "A selected idea and a testable assumption.",
+      "practice": "Build the smallest faithful representation needed to learn.",
+      "evidence": "A working prototype, test notes and a decision on the assumption."
+    },
+    {
+      "name": "Research",
+      "level": 2,
+      "requires": "A clear question and a source register.",
+      "practice": "Collect relevant evidence, compare sources and document findings.",
+      "evidence": "A research brief, source register and findings with citations."
+    },
+    {
+      "name": "Build",
+      "level": 2,
+      "requires": "A tested design and explicit acceptance criteria.",
+      "practice": "Implement a complete task flow with inputs, outputs and failure handling.",
+      "evidence": "A runnable deliverable and recorded checks against each acceptance criterion."
+    },
+    {
+      "name": "Analysis",
+      "level": 2,
+      "requires": "Relevant evidence and validated data.",
+      "practice": "Define the comparison, check assumptions and examine alternative explanations.",
+      "evidence": "Reproducible calculations or reasoning, uncertainty and a supported conclusion."
+    },
+    {
+      "name": "Engineering",
+      "level": 3,
+      "requires": "Build capability and operational constraints.",
+      "practice": "Connect architecture, quality, and operational readiness.",
+      "evidence": "A production-ready system with monitoring, failure modes and runbooks."
+    },
+    {
+      "name": "Synthesis",
+      "level": 3,
+      "requires": "Research and analysis from more than one relevant perspective.",
+      "practice": "Connect findings into a coherent point of view.",
+      "evidence": "A synthesis document with sources, trade-offs and a recommended position."
+    },
+    {
+      "name": "Deploy",
+      "level": 2,
+      "requires": "A verified build, target environment and release authority.",
+      "practice": "Prepare configuration, run release checks and confirm the outcome.",
+      "evidence": "A release record, rollback plan and post-deploy verification."
+    },
+    {
+      "name": "Prompt Design",
+      "level": 2,
+      "requires": "A clear goal, input context and quality criteria.",
+      "practice": "Specify task, constraints and output; test against normal and difficult examples.",
+      "evidence": "A reusable prompt with evaluation examples, observed failures and revisions."
+    },
+    {
+      "name": "Systems Thinking",
+      "level": 3,
+      "requires": "A defined system boundary and relevant observations.",
+      "practice": "Map actors, dependencies, feedback loops and unintended effects.",
+      "evidence": "A causal map, explicit assumptions and a tested intervention hypothesis."
+    },
+    {
+      "name": "AI Collaboration",
+      "level": 2,
+      "requires": "Core awareness, a defined task and appropriate tools.",
+      "practice": "Assign useful work, verify outputs and maintain human decision ownership.",
+      "evidence": "A completed outcome with verification notes, handoffs and unresolved uncertainties."
+    }
+  ]
+}
