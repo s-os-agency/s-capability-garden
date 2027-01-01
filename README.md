@@ -1,5 +1,8 @@
 # S/ Capability Garden — Version 1
 
+
+[**▶ Open the MotionSites repository showcase**](./showcase.html) · HTML preview with Dubai clock (download/open via a local server).
+
 **A living tree of human judgment and AI capability.**
 
 Owned and maintained by S/Agency by Seif Alsoub.
